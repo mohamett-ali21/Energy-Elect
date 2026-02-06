@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Energy Company</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<style>
+    /* PAGE HEADER */
+.page-header {
+  background: var(--blue-main);
+  color: var(--white);
+  padding: 60px 20px;
+  text-align: center;
+}
+.page-header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+.page-header p {
+  font-size: 1.1rem;
+  color: var(--gray-light);
+}
+
+/* ABOUT SECTION */
+.about-section {
+  padding: 80px 20px;
+  background: var(--gray-light);
+}
+.about-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.about-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+.about-text {
+  flex:1;
+  min-width: 300px;
+}
+.about-text h2 {
+  font-size: 1.8rem;
+  color: var(--blue-main);
+  margin-bottom: 15px;
+  margin-top: 20px;
+}
+.about-text p, .about-text ul {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--blue-main);
+}
+.about-text ul {
+  list-style: disc inside;
+}
+.about-text ul li {
+  margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+  .about-row {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-text ul {
+    text-align: left;
+    margin: 0 auto;
+  }
+  .page-header h1 { font-size:2.2rem; }
+}
+
+</style>
+<body>
+ <div class="header">
+        <div class="logo"><img src="../img/l.png" alt=""></div>
+        <div class="nav">
+            <ul><li><a href="../index.html">Home</a></li></ul>
+            <ul><li><a href="service.html">Service</a></li></ul>
+            <ul><li><a href="about.html">About</a></li></ul>
+            <ul><li><a href="contact.html">Contact</a></li></ul>
+        </div>
+       <div class="CTA"><a href="login.html">Login</a></div>
+    </div>
+  <!-- HEADER -->
+  <header class="page-header">
+    <div class="container">
+      <h1>About Energy Company</h1>
+      <p>Committed to delivering reliable, sustainable, and smart energy solutions for homes and businesses.</p>
+    </div>
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section">
+    <div class="container about-row">
+      <div class="about-image">
+        <img src="../img/contac bg.jpg" alt="Our Team & Mission">
+      </div>
+      <div class="about-text">
+        <h2>Our Mission</h2>
+        <p>Energy Company aims to empower communities by providing sustainable and reliable electricity solutions. Our focus is on innovation, safety, and customer satisfaction.</p>
+        <h2>Our Vision</h2>
+        <p>To be the leading provider of smart energy solutions in the region, offering modern technology and support to both residential and commercial clients.</p>
+        <h2>Our Values</h2>
+        <ul>
+          <li>Reliability: Ensuring uninterrupted power supply.</li>
+          <li>Innovation: Adopting cutting-edge technology for efficiency.</li>
+          <li>Customer-Centric: Always prioritizing client needs and satisfaction.</li>
+          <li>Sustainability: Promoting clean and eco-friendly energy solutions.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>Energy Company</h3>
+        <p>Providing clean, reliable, and affordable electricity solutions for homes and businesses.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./service.html">Services</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact Us</h3>
+        <p>Email: info@energy.com</p>
+        <p>Phone: +252 61 1234567</p>
+        <p>Address: Mogadishu, Somalia</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Energy Company. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

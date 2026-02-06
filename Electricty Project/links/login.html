@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Energy Company Login</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<style>
+    :root {
+  --blue-main: #112d4e;
+  --blue-soft: #3f72af;
+  --yellow: #facf39;
+  --light: #f9f7f7;
+  --white: #ffffff;
+}
+
+body {
+  margin:0;
+  font-family: 'Inter', sans-serif;
+  background: var(--light);
+}
+
+.login-section {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--blue-main);
+}
+
+.login-container {
+  background: var(--white);
+  padding: 50px;
+  border-radius: 15px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-header h1 {
+  color: var(--blue-main);
+  margin-bottom: 10px;
+}
+
+.login-header p {
+  color: var(--blue-soft);
+  margin-bottom: 30px;
+}
+
+.login-form label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border:1px solid #ddd;
+  box-sizing: border-box;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  background: var(--yellow);
+  color: var(--blue-main);
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #facf3980;
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media(max-width:500px){
+  .login-container {
+    padding: 30px;
+  }
+}
+
+</style>
+<body>
+ <div class="header">
+        <div class="logo"><img src="../img/l.png" alt=""></div>
+        <div class="nav">
+            <ul><li><a href="../index.html">Home</a></li></ul>
+            <ul><li><a href="service.html">Service</a></li></ul>
+            <ul><li><a href="about.html">About</a></li></ul>
+            <ul><li><a href="contact.html">Contact</a></li></ul>
+        </div>
+       <div class="CTA"><a href="login.html">Admin</a></div>
+    </div>
+  <!-- LOGIN TOP SECTION -->
+  <section class="login-section">
+    <div class="login-container">
+      <div class="login-header">
+        <h1>Energy Company Dashboard</h1>
+        <p>Enter your credentials to access the admin panel</p>
+      </div>
+      
+      <form id="loginForm" class="login-form">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Username" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Password" required>
+
+        <button type="submit" class="login-btn">Login</button>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    const loginForm = document.getElementById("loginForm");
+    loginForm.addEventListener("submit", function(e){
+      e.preventDefault();
+      const user = document.getElementById("username").value;
+      const pass = document.getElementById("password").value;
+
+      // Simple JS login (for demo)
+      if(user === "admin" && pass === "1234"){
+        alert("Login successful!");
+        window.location.href = "staff.html"; // dashboard page
+      } else {
+        alert("Invalid credentials!");
+      }
+    });
+  </script>
+
+</body>
+</html>

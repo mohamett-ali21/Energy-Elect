@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  /* ROOT COLORS */
+:root {
+  --primary: #0b3c5d;
+  --secondary: #1f6aa5;
+  --light: #f4f7fb;
+  --white: #ffffff;
+  --border: #dce3ec;
+  --success: #2e8b57;
+  --danger: #c0392b;
+}
+
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* BODY */
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #eaf1f8, #f8fbff);
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* MAIN SECTION */
+.sec {
+  max-width: 1000px;
+  margin: auto;
+  background: var(--white);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* TITLE */
+.sec h3 {
+  color: var(--primary);
+  margin-bottom: 20px;
+  font-size: 22px;
+  border-left: 5px solid var(--secondary);
+  padding-left: 12px;
+}
+
+/* GRID FORM */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+/* INPUTS & SELECT */
+.grid input,
+.grid select {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.grid input:focus,
+.grid select:focus {
+  outline: none;
+  border-color: var(--secondary);
+  box-shadow: 0 0 0 3px rgba(31, 106, 165, 0.15);
+}
+
+/* BUTTON */
+button {
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  padding: 14px 20px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+  background: var(--secondary);
+  transform: translateY(-1px);
+}
+
+/* TABLE WRAPPER */
+.show {
+  margin-top: 35px;
+  overflow-x: auto;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 14px;
+}
+
+/* TABLE HEAD */
+thead {
+  background: var(--primary);
+  color: var(--white);
+}
+
+th,
+td {
+  padding: 12px 10px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ROW HOVER */
+tbody tr:hover {
+  background: #f2f7fc;
+}
+
+/* STATUS */
+.paid {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.unpaid {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+/* ACTION BUTTONS */
+.action-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  border: none;
+  margin: 2px;
+}
+
+.action-btn.pay {
+  background: var(--success);
+  color: #fff;
+}
+
+.action-btn.del {
+  background: var(--danger);
+  color: #fff;
+}
+
+.action-btn:hover {
+  opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  body {
+    padding: 20px;
+  }
+
+  .sec {
+    padding: 20px;
+  }
+
+  th,
+  td {
+    font-size: 13px;
+  }
+}
+
+</style>
+<body>
+  <section class="sec">
+    <h3>Customer Registration</h3>
+    <div class="grid">
+      <input id="nameInput" placeholder="Customer Name">
+
+      <select id="districtInput">
+        <option value="">Select District</option>
+        <option>Hodan</option>
+        <option>Wardhigley</option>
+        <option>Howlwadaag</option>
+      </select>
+
+
+      <input id="houseInput" placeholder="House Number">
+
+      <input type="number" id="prevInput" placeholder="Previous Meter Reading">
+      <input type="number" id="currInput" placeholder="Current Meter Reading">
+    </div>
+    <button id="calcid">Calculate & Save</button>
+    </div>
+
+    <div class="show" id="show">
+       <table>
+    <thead>
+      <tr>
+        <th>Customer ID</th>
+        <th>Customer Name</th>
+        <th>District</th>
+        <th>Used (kWh)</th>
+        <th>Total Amount</th>
+        <th>Payment Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="tbody"></tbody>
+  </table>
+    </div>
+
+  </section>
+<script src="app.js"></script>
+
+</body>
+
+</html>
